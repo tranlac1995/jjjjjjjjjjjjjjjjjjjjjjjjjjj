@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "Trang điện tử hỗ trợ công tác quản lý tư tưởng và hoạt động thi đua",
+  "short_name": "Trợ lý Đại đội 5",
+  "lang": "vi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#03432b",
+  "theme_color": "#06351e",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

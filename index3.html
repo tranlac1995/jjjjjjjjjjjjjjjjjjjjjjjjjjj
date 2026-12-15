@@ -1,0 +1,96 @@
+﻿<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trang điện tử hỗ trợ công tác tư tưởng và thi đua</title><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800;900&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}body{margin:0;font-family:'Be Vietnam Pro',Arial,sans-serif;color:white;background:radial-gradient(ellipse at 50% 60%,#087b51,#00372b 55%,#021d17);min-height:100vh}header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 3%;background:linear-gradient(100deg,#06351e,#00603a,#04291c);border-bottom:2px solid #e7ce64}.brand{display:flex;align-items:center;gap:14px;color:#ffe47a;font-weight:800;text-align:center;font-size:clamp(12px,1.3vw,20px)}.brand img{width:65px;border-radius:50%}.brand strong{display:block;font-size:1.35em}nav{display:flex;gap:10px;flex-wrap:wrap}a{color:inherit;text-decoration:none}nav a{padding:10px 16px;border-radius:12px;font-weight:700;font-size:14px}nav a:hover,nav a:first-child{background:linear-gradient(#198d45,#07512b);box-shadow:0 0 12px #e6d354;border:1px solid #e6d354}.hero img{width:100%;display:block}.hero{position:relative}.cards{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;padding:0 4%;margin-top:-5px}.card{--c:#075c30;--d:#002e19;display:block;overflow:hidden;border:3px solid #ffe078;border-radius:28px;background:linear-gradient(145deg,var(--c),var(--d));box-shadow:0 0 8px #fff2a0,0 0 25px #e9ba4770,inset 0 0 15px #ffffff25;transition:transform .22s,box-shadow .22s}.card:nth-child(2){--c:#bc180b;--d:#590500}.card:nth-child(3){--c:#0756a5;--d:#06284e}.card:hover,.card:focus-visible{transform:translateY(-6px);box-shadow:0 0 30px #ffe36b}.card img{display:block;width:100%;aspect-ratio:2.65;object-fit:cover;border-bottom:2px solid #ffdc65}.label{display:flex;align-items:center;justify-content:center;gap:16px;padding:20px 10px;min-height:100px;color:#ffe77b;text-shadow:0 3px 3px #000;font-size:clamp(18px,2.1vw,34px);font-weight:900;text-align:center}.symbol{font-size:1.6em}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:25px 4%}.stat{border:1px solid #d5e98c;border-radius:17px;padding:14px;background:linear-gradient(#08764c,#03402b);box-shadow:inset 0 0 14px #49d28d55;text-align:center;font-size:13px}.stat strong{display:block;color:#ffe76d;font-size:22px;margin-top:4px}footer{text-align:center;padding:18px 12px;background:linear-gradient(#df240b,#850800);border-top:3px solid #ffdc61;color:#ffe577;font-weight:800}footer small{display:block;color:white;margin-top:8px;font-weight:400}@media(max-width:760px){header{flex-direction:column;gap:8px}.brand img{width:48px}nav{justify-content:center}nav a{font-size:12px;padding:7px 9px}.cards{grid-template-columns:1fr;gap:18px;margin:16px auto;max-width:550px}.label{min-height:75px;font-size:23px}.stats{grid-template-columns:repeat(2,1fr)}.hero img{min-height:0}footer{font-size:12px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+body{display:flex;flex-direction:column}main{flex:1;position:relative;isolation:isolate;background:#03432b url('banner.webp') center top/cover no-repeat;display:flex;flex-direction:column;justify-content:space-between;min-height:calc(100svh - 150px)}.hero{padding:2vw 23% 0;text-align:center;min-height:clamp(180px,23vw,390px)}.hero h1,.hero h2,.hero h3{margin:0 0 10px;font-weight:900;text-shadow:0 2px 4px #001b30,0 0 9px #001b30}.hero h1{font-size:clamp(20px,3vw,48px);color:#fff}.hero h2{font-size:clamp(14px,1.65vw,28px);color:#ffe679;background:linear-gradient(#c51d0c,#790800);border:1px solid #ffdf73;border-radius:30px;padding:9px 12px}.hero h3{font-size:clamp(15px,2vw,30px)}.cards{margin-top:0;z-index:1;padding:0 3%;gap:20px}.card img{aspect-ratio:2.1;object-fit:cover}.stats{margin:20px 3%}.stat{background:linear-gradient(#08764cbb,#03402bdd);backdrop-filter:blur(5px)}@media(max-width:760px){main{background-size:auto 100%;background-position:center top}.hero{padding:20px 12px;min-height:200px;background:linear-gradient(#002b4055,transparent)}.cards{width:100%;padding:0 5%;margin:0 auto}.card img{aspect-ratio:2}.stats{margin:20px 5%}}
+/* HIỆU ỨNG TIÊU ĐỀ VÀNG ÁNH KIM NỔI 3D */
+.hero h1,
+.hero h3 {
+    color: #ffe36b !important;
+    font-family: 'Be Vietnam Pro', Arial, sans-serif;
+    font-weight: 900;
+    -webkit-text-stroke: 0.6px #594000;
+    text-shadow:
+        0 1px 0 #c99a20,
+        0 2px 0 #b48716,
+        0 3px 0 #8b6510,
+        0 4px 0 #634608,
+        0 5px 6px #00271b,
+        0 0 12px #002d20,
+        0 0 20px #00000080;
+    letter-spacing: 0.5px;
+}
+
+.hero h1 {
+    font-size: clamp(22px, 3.2vw, 50px);
+}
+
+.hero h3 {
+    font-size: clamp(18px, 2.2vw, 34px);
+}/* TIÊU ĐỀ VÀNG KEM TRANG TRỌNG */
+.hero h1,
+.hero h3 {
+    color: #e8d5a3 !important;
+    font-weight: 900;
+    -webkit-text-stroke: 0.7px #173b32;
+    text-shadow:
+        0 2px 0 #173b32,
+        0 3px 5px #00000090;
+    letter-spacing: 0.3px;
+}
+
+.hero h1 {
+    font-size: clamp(22px, 3vw, 48px);
+}
+
+.hero h3 {
+    font-size: clamp(18px, 2vw, 30px);
+}/* TIÊU ĐỀ XANH NAVY */
+.hero h1,
+.hero h3 {
+    color: #082c4c !important;
+    font-weight: 900;
+    -webkit-text-stroke: 0.8px #e2edf5;
+    text-shadow:
+        0 2px 0 #ffffff90,
+        0 3px 5px #001b3050;
+    letter-spacing: 0.5px;
+}
+
+.hero h1 {
+    font-size: clamp(22px, 3vw, 48px);
+}
+
+.hero h3 {
+    font-size: clamp(18px, 2vw, 30px);
+}/* ĐỒNG BỘ HIỆU ỨNG BA DÒNG TIÊU ĐỀ */
+.hero h1,
+.hero h3 {
+    display: table;
+    margin: 0 auto 12px;
+    padding: 8px 24px;
+    color: #ffe7a0 !important;
+    background: linear-gradient(180deg,#b51c0c,#780900);
+    border: 1px solid #e6c46a;
+    border-radius: 30px;
+    font-weight: 900;
+    -webkit-text-stroke: 0;
+    text-shadow: 0 2px 3px #420000;
+    box-shadow: 0 4px 8px #00000030;
+    letter-spacing: 0.3px;
+}
+
+.hero h1 {
+    font-size: clamp(20px,2.8vw,44px);
+}
+
+.hero h3 {
+    font-size: clamp(16px,1.9vw,28px);
+}
+
+@media(max-width:760px) {
+    .hero h1,
+    .hero h3 {
+        padding: 8px 15px;
+        margin-bottom: 10px;
+    }
+}</style></head><body><header><a class="brand" href="index.html"><img src="logo.webp" alt=""><span>ĐẠI ĐỘI 5 – TIỂU ĐOÀN 8 – TRUNG ĐOÀN 18<strong>SƯ ĐOÀN 325</strong></span></a><nav><a href="index.html">⌂ Trang chủ</a><a href="tutuong.html">Công tác tư tưởng</a><a href="thidua.html">Thi đua</a><a href="quantri.html">Quản trị</a></nav></header><main><section class="hero"><h1>TRANG ĐIỆN TỬ HỖ TRỢ</h1><h2>CÔNG TÁC QUẢN LÝ TƯ TƯỞNG VÀ HOẠT ĐỘNG THI ĐUA</h2></section><section class="cards" aria-label="Phân hệ chức năng"><a class="card" href="tutuong.html"><img src="tutuong.webp" alt=""><div class="label"><span class="symbol">★</span>CÔNG TÁC<br>TƯ TƯỞNG</div></a><a class="card" href="thidua.html"><img src="thidua.webp" alt=""><div class="label"><span class="symbol">🏆</span>HOẠT ĐỘNG<br>THI ĐUA</div></a><a class="card" href="quantri.html"><img src="quantri.webp" alt=""><div class="label"><span class="symbol">⚙</span>QUẢN TRỊ<br>HỆ THỐNG</div></a></section><section class="stats"><div class="stat">Phân hệ chức năng<strong>03</strong></div><div class="stat">Tập thể thi đua<strong>—</strong></div><div class="stat">Báo cáo tổng hợp<strong>—</strong></div><div class="stat"><span id="date"></span><strong id="clock"></strong></div></section></main><footer>★ VỮNG VÀNG BẢN LĨNH – ĐOÀN KẾT HIỆP ĐỒNG – HOÀN THÀNH XUẤT SẮC NHIỆM VỤ ★<small>Trung úy Nguyễn Đăng Quân – Chính trị viên phó Đại đội</small></footer><script>function tick(){const d=new Date();document.getElementById('date').textContent=d.toLocaleDateString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh',weekday:'long',day:'2-digit',month:'2-digit',year:'numeric'});document.getElementById('clock').textContent=d.toLocaleTimeString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh',hour12:false})}tick();setInterval(tick,1000);</script></body></html>
